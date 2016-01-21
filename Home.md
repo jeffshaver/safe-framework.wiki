@@ -1,3 +1,16 @@
+# Node server changes for Cloud 9
+* In server.js change these lines:
+```javascript
+// Change these
+app.listen(5000, function () {
+  console.log('Listening on port 5000')
+})
+// To this:
+app.listen(process.env.PORT, function () {
+  console.log('Listening on port ' + process.env.PORT)
+})
+```
+
 # Hot Module Reloading and Cloud 9
 
 * Follow the steps on [cloud nine](https://docs.c9.io/docs/multiple-ports) to enable the port 8081
@@ -5,7 +18,7 @@
 ```javascript
 // Change the following line
 b.plugin(liveReactLoad)
-// to this
+// To this
 b.plugin(liveReactLoad, {port: 8081, host: 'safe-framework-<username>.c9users.io'})
 ```
 * Run `gulp watch`
