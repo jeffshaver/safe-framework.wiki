@@ -17,7 +17,7 @@ app.listen(process.env.PORT, function () {
 * Change the gulpfile.js file like this:
 ```javascript
 // Change the following line
-b.plugin(liveReactLoad)
+b.plugin(liveReactLoad, {})
 // To this
 b.plugin(liveReactLoad, {port: 8081, host: 'safe-framework-<username>.c9users.io'})
 ```
