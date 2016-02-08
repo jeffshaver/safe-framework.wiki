@@ -46,3 +46,13 @@ b.plugin(liveReactLoad, {})
 b.plugin(liveReactLoad, {port: 8081, host: 'safe-framework-<username>.c9users.io'})
 ```
 * Run `gulp watch`
+
+# Building safe-framework
+```bash
+npm run build
+```
+
+# Building safe-framework examples
+```bash
+npm run build-examples
+```
