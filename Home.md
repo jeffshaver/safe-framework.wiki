@@ -22,6 +22,15 @@ npm install
 npm install -g gulp
 ```
 
+## Create a config file
+```
+// config.js
+module.exports = {
+  hotModuleReloadUri: 'safe-framework-<username>.c9users.io',
+  port: process.env.PORT
+}
+```
+
 # Node server changes for Cloud 9
 * In server.js change these lines:
 ```javascript
