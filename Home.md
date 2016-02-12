@@ -45,3 +45,8 @@ npm run build
 ```bash
 npm run build-examples
 ```
+
+# Configure Cloud9 to use VIM
+```bash
+git config --global core.editor vim
+```
