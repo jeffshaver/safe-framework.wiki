@@ -31,7 +31,7 @@ module.exports = {
 }
 ```
 
-* Run this:
+* Run this (at your top level and in the examples directory):
 ```bash
 gulp watch
 ```
@@ -68,6 +68,11 @@ npm run build
 # Building safe-framework examples
 ```bash
 npm run build-examples
+```
+
+# Start your node server
+```bash
+node server.js
 ```
 
 # Configure Cloud9 to use VIM
