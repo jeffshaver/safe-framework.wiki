@@ -4,8 +4,8 @@
 We should keep our install of nodejs up-to-date. As of this writing, the latest version if `v5.5.0`.
 
 ```bash
-nvm install v5.5.0
-nvm alias default v5.5.0
+nvm install v5.7.0
+nvm alias default v5.7.0
 ```
 
 ## Install node modules
