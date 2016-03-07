@@ -75,6 +75,18 @@ npm run build-examples
 node server.js
 ```
 
+# Bumping versions
+Please note that these commands do a few things:
+* Update `package.json`
+* Update `examples/package.json`
+* Create a commit with the new version number as the commit message
+* Create a tag for the release in git
+```bash
+npm run bump-patch # bump patch version (0.0.x)
+npm run bump-minor # bump minor version (0.x.0)
+npm run bump-major # bump major version (x.0.0)
+```
+
 # Configure Cloud9 to use VIM
 ```bash
 git config --global core.editor vim
