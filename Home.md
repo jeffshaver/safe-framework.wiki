@@ -1,11 +1,11 @@
 # Setting up Cloud 9
 
 ## Updating Node/NPM
-We should keep our install of nodejs up-to-date. As of this writing, the latest version if `v5.5.0`.
+We should keep our install of nodejs up-to-date. As of March 16, 2016, the latest version if `v5.8.0`.
 
 ```bash
-nvm install v5.7.0
-nvm alias default v5.7.0
+nvm install v5.8.0
+nvm alias default v5.8.0
 ```
 
 ## Install node modules
@@ -37,11 +37,11 @@ gulp watch
 ```
 
 ## Having .jsx files open with JSX syntax highlighting
-1. Open the Cloud9 menu in the top-left corner
-2. Click "Open Your User Settings"
-3. Under the `ace` key, there should be another key that says `custom-types`
-4. Under the `custom-types` key there should be a `json()` key
-5. Under the `json()` key, put this key/value pair `"jsx": "jsx"`
+1. Open the Cloud9 menu in the top-left corner.
+2. Click "Open Your User Settings".
+3. Under the `ace` key, there should be another key that says `@custom-types`. If not, create it.
+4. Under the `@custom-types` key, there should be a `json()` key.
+5. Under the `json()` key, put this key/value pair `"jsx": "jsx"`.
 
 It will look something this after the change:
 ```javascript
@@ -49,7 +49,7 @@ It will look something this after the change:
   // ...
   "ace": {
     // ...
-    "custom-types": {
+    "@custom-types": {
       // ...
       "json()" : {
         // ...
