@@ -39,8 +39,8 @@ gulp watch
 ## Having .jsx files open with JSX syntax highlighting
 1. Open the Cloud9 menu in the top-left corner.
 2. Click "Open Your User Settings".
-3. Under the `ace` key, there should be another key that says `@custom-types`. If not, create it.
-4. Under the `@custom-types` key, there should be a `json()` key.
+3. Under the `ace` key, there should be another key that says `custom-types`. If not, create it.
+4. Under the `custom-types` key, there should be a `json()` key.
 5. Under the `json()` key, put this key/value pair `"jsx": "jsx"`.
 
 It will look something this after the change:
