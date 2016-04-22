@@ -1,0 +1,12 @@
+[Using Charts](#using-charts)  
+* [Importing](#import)  
+* [How to Use](#how-to-use)
+* [Data](#data)
+* [Axes](#axes)
+* [Options](#options)
+* [Scatter Chart](#scatter-chart)
+* [Defualt](#default-charts)
+
+[Future](#future)
+* [ChartJS Features](#chartjs-features)
+* [Safe Features](#safe-features)
