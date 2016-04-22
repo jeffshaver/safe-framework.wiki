@@ -6,6 +6,7 @@
 * [Options](#options)
 * [Scatter Chart](#scatter-chart)
 * [Defualt](#default-charts)
+
 [Future](#future)
 * [ChartJS Features](#chartjs-features)
 * [Safe Features](#safe-features)
