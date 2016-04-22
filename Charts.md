@@ -121,3 +121,17 @@ Default Charts are provided several properties to populate both the chart and ta
   title={'US and USSR nuclear stockpiles'}
 />
 ```
+
+### Future
+
+There are several features that need to be added to both this framework and ChartJS that will provide for easier to use and a better user experience.
+
+#### ChartJS Features
+* Zooming: It would be nice to have some type of zooming for Charts. Currently a [Ticket](https://github.com/nnnick/Chart.js/issues/726) in ChartJS for this issue.
+* Data Objects: This feature is currently supported within this framework, but they are working on supporting it in ChartJS. Incorporate these changes once this ticket is done: https://github.com/nnnick/Chart.js/issues/726
+* Drill Downs: Would be helpful to be able to drill down into a dataset into another one. https://github.com/nnnick/Chart.js/issues/726
+* Legend Position: The legend can only be on the bottom or the top of the chart. A feature has been added to ChartJS to add them to both the right and left. https://github.com/nnnick/Chart.js/issues/2059
+
+#### Safe Features
+* Data Functions: In additional to the property **dataProperty** for axes, add a way to have a function to provide a custom data field.
+* Single Data for Default: Add a way to provide just a data property to provide to both the chart and table.
