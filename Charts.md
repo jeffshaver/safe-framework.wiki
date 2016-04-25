@@ -27,7 +27,7 @@ Also included are *Default* charts which contain both one of the above charts al
 
 ### How to Use
 
-Any property present in the [Chart.JS Documentation](https://nnnick.github.io/Chart.js/docs-v2/) can be provided to our custom charts (make sure to go to the docs-v2 page as the original page points to the version 1 documentation). 
+Any property present in the [Chart.JS Documentation](http://www.chartjs.org/docs/) can be provided to our custom charts. 
 
 ```xml
 <AreaChart
