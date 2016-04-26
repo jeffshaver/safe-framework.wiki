@@ -122,6 +122,22 @@ Default Charts are provided several properties to populate both the chart and ta
 />
 ```
 
+#### Coloring Scheme
+
+ChartJS provides a grayscale coloring scheme for it's charts by default. To override this in ChartJS, a color needs to be assigned to each dataset when providing the data.
+
+**colorGenerator**
+This property was created to allow for an easier way to provide a color scheme to a chart without the need to provide a color to each dataset. This option takes a **function** with a single parameter with the number of datasets. This function should return an array of hex strings. Below is the default function.
+
+```javascript
+colorGenerator: function(numDataSets) {
+  return chroma.scale('RdYlBu')
+    .colors(Math.min(numDataSets, 2));
+}
+```
+
+ChromaJS is being used as the framework to generate our coloring scale. https://github.com/gka/chroma.js/wiki/Predefined-Colors
+
 ### Future
 
 There are several features that need to be added to both this framework and ChartJS that will provide for easier to use and a better user experience.
