@@ -67,7 +67,7 @@ npm run build
 
 # Building safe-framework examples
 ```bash
-npm run build-examples
+npm run build:examples
 ```
 
 # Start your node server
@@ -82,9 +82,9 @@ Please note that these commands do a few things:
 * Create a commit with the new version number as the commit message
 * Create a tag for the release in git
 ```bash
-npm run bump-patch # bump patch version (0.0.x)
-npm run bump-minor # bump minor version (0.x.0)
-npm run bump-major # bump major version (x.0.0)
+npm run bump:patch # bump patch version (0.0.x)
+npm run bump:minor # bump minor version (0.x.0)
+npm run bump:major # bump major version (x.0.0)
 ```
 
 # Configure Cloud9 to use VIM
